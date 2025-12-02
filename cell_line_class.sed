@@ -1,0 +1,14 @@
+s/cello:Hybridoma/cello:CellLine/g
+s/cello:TransformedCellLine/cello:CellLine/g
+s/cello:CancerCellLine/cello:CellLine/g
+s/cello:FiniteCellLine/cello:CellLine/g
+s/cello:SpontaneouslyImmortalizedCellLine/cello:CellLine/g
+s/cello:InducedPluripotentStemCell/cello:CellLine/g
+s/cello:TelomeraseImmortalizedCellLine/cello:CellLine/g
+s/cello:UndefinedCellLineType/cello:CellLine/g
+s/cello:HybridCellLine/cello:CellLine/g
+s/cello:EmbryonicStemCell/cello:CellLine/g
+s/cello:SomaticStemCell/cello:CellLine/g
+s/cello:FactorDependentCellLine/cello:CellLine/g
+s/cello:StromalCellLine/cello:CellLine/g
+s/cello:ConditionallyImmortalizedCellLine/cello:CellLine/g
